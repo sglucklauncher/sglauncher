@@ -1,0 +1,22 @@
+SGLuck HTML - PNG Dosyaları ve Satır Numaraları
+================================================
+
+HTML dosyası: index.html
+
+launcher-icon.png
+  - Satır 660: <img src="launcher-icon.png" alt="Stumble Luck">  (Hero banner logo)
+  - Satır 671: <img src="launcher-icon.png" alt="Launcher">     (Launcher butonu ikonu)
+
+discord-icon.png
+  - Satır 682: <img src="discord-icon.png" alt="Discord">       (Discord butonu ikonu)
+  - Satır 692: <img src="discord-icon.png" alt="Discord">       (Footer Discord sosyal ikonu)
+
+tiktok-icon.png
+  - Satır 700: <img src="tiktok-icon.png" alt="TikTok">         (Footer TikTok sosyal ikonu)
+
+
+Not: JPG dosyaları (PNG değil):
+  - Satır 514: hero-galaxy.jpg  →  .hero-banner arka planı
+  - Satır 603: nebula-background.jpg  →  .galaxy::before (animasyonlu nebula arka plan)
+
+GIF kullanılmıyor. Arka plan olarak nebula-background.jpg kullanılıyor (şehir GIF'i yerine nebula).
